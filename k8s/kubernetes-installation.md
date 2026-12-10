@@ -491,16 +491,4 @@ l2advertisement.metallb.io/l2-advertisement created
 
 ---
 
-## Lab completion checklist
 
-- [ ] All three Ubuntu nodes have unique hostnames and stable IP addresses.
-- [ ] Hostname resolution works between all nodes.
-- [ ] Swap is disabled on all nodes.
-- [ ] Required kernel modules and sysctl settings are configured.
-- [ ] `containerd`, `kubelet`, `kubeadm`, and `kubectl` are installed.
-- [ ] The control plane initialized successfully.
-- [ ] Calico Pods are healthy.
-- [ ] Both worker nodes joined and show `Ready`.
-- [ ] The Nginx application is accessible through NodePort.
-- [ ] Local Path Provisioner is installed and configured as the default StorageClass.
-- [ ] MetalLB is installed and its address pool and L2 advertisement are configured.
