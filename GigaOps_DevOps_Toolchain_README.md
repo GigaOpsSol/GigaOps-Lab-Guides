@@ -1,4 +1,4 @@
-# GigaOps DevOps Toolchain – Installation Guide
+# DevOps Toolchain – Installation Guide
 
 ![Platform](https://img.shields.io/badge/platform-Ubuntu%2022.04%20%2F%2024.04-blue)
 ![Architecture](https://img.shields.io/badge/architecture-amd64%20%7C%20arm64-brightgreen)
