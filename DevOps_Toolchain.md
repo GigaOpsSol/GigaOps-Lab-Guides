@@ -601,70 +601,7 @@ Official project: https://github.com/mikefarah/yq
 
 ---
 
-## 16. Kustomize – No Separate Installation Required
-
-For most Kubernetes labs, a separate Kustomize binary is unnecessary because `kubectl` includes Kustomize functionality.
-
-Verify:
-
-```bash
-kubectl kustomize --help
-```
-
-Build a Kustomize directory:
-
-```bash
-kubectl kustomize ./k8s/overlays/dev
-```
-
-Apply it:
-
-```bash
-kubectl apply -k ./k8s/overlays/dev
-```
-
----
-
-## 17. Useful Kubernetes Context Commands
-
-These commands are useful after AWS CLI, kubectl and eksctl are installed.
-
-List kubeconfig contexts:
-
-```bash
-kubectl config get-contexts
-```
-
-Show the active context:
-
-```bash
-kubectl config current-context
-```
-
-Connect kubectl to an existing EKS cluster:
-
-```bash
-aws eks update-kubeconfig --region us-east-1 --name CLUSTER_NAME
-```
-
-Verify cluster access:
-
-```bash
-kubectl get nodes
-kubectl get namespaces
-```
-
-Show the EKS token helper provided by AWS CLI:
-
-```bash
-aws eks get-token --cluster-name CLUSTER_NAME --region us-east-1
-```
-
-> You normally do not need to install `aws-iam-authenticator` separately when using a current AWS CLI v2; `aws eks get-token` is provided by AWS CLI.
-
----
-
-## 18. Optional Tool Recommendations
+## 16. Optional Tool Recommendations
 
 Consider adding these tools if they are included in the course:
 
@@ -686,50 +623,7 @@ Consider adding these tools if they are included in the course:
 
 ---
 
-## 19. Final Verification – Check Installed Tools
-
-Run this block after installation:
-
-```bash
-echo "===== SYSTEM ====="
-lsb_release -a 2>/dev/null || cat /etc/os-release
-uname -m
-
-echo "===== SOURCE CONTROL ====="
-git --version
-gh --version
-
-echo "===== CONTAINERS ====="
-docker --version
-podman --version
-buildah --version
-skopeo --version
-
-echo "===== KUBERNETES ====="
-kubectl version --client
-helm version
-argocd version --client
-kubectl kustomize --help >/dev/null && echo "Kustomize: available through kubectl"
-
-echo "===== AWS ====="
-aws --version
-eksctl version
-
-echo "===== INFRASTRUCTURE / AUTOMATION ====="
-terraform version
-ansible --version
-
-echo "===== SECURITY / YAML ====="
-trivy --version
-yq --version
-jq --version
-```
-
-A command that reports `command not found` has not been installed successfully or is not available in the current user's `PATH`.
-
----
-
-## 20. Important Notes for Students
+## 17. Important Notes for Students
 
 1. **Use the correct user:** Install system-wide tools with `sudo`. Do not mix root and normal-user kubeconfig or AWS configuration unintentionally.
 2. **Docker and Podman:** They can coexist. Avoid `podman-docker` if you intend to use the Docker CLI.
@@ -739,7 +633,7 @@ A command that reports `command not found` has not been installed successfully o
 6. **Latest is not always best for production:** For classroom nodes, latest stable is convenient. For production, pin and test versions, record them, and upgrade intentionally.
 7. **Official sources:** The links in this README point to vendor-maintained installation documentation. Review the instructions when the vendors change their release process.
 
-## 21. Official Documentation
+## 18. Official Documentation
 
 - [Docker Engine – Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 - [Podman Installation](https://podman.io/docs/installation)
