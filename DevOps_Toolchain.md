@@ -475,7 +475,20 @@ Official instructions: https://docs.aws.amazon.com/cli/latest/userguide/getting-
 `eksctl` is the official command-line utility for creating and managing Amazon EKS clusters. The command below downloads the latest official release and verifies its SHA-256 checksum before installation.
 
 ```bash
-ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/') && PLATFORM="$(uname -s)_${ARCH}" && curl -fsSLO "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_${PLATFORM}.tar.gz" && curl -fsSL "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_checksums.txt" | grep "${PLATFORM}.tar.gz" | sha256sum --check && tar -xzf "eksctl_${PLATFORM}.tar.gz" -C /tmp && sudo install -m 0755 /tmp/eksctl /usr/local/bin/eksctl && rm -f "eksctl_${PLATFORM}.tar.gz" /tmp/eksctl
+ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
+PLATFORM="$(uname -s)_${ARCH}"
+
+curl -fsSLO "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_${PLATFORM}.tar.gz"
+
+curl -fsSL "https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_checksums.txt" \
+| grep "eksctl_${PLATFORM}.tar.gz$" \
+| sha256sum --check
+
+tar -xzf "eksctl_${PLATFORM}.tar.gz" -C /tmp
+
+sudo install -m 0755 /tmp/eksctl /usr/local/bin/eksctl
+
+rm -f "eksctl_${PLATFORM}.tar.gz" /tmp/eksctl
 ```
 
 Verify:
