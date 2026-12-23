@@ -12,6 +12,38 @@ Use the guides in the recommended order below.
 | 2 | [kubectl Commands Reference](./02-kubectl-commands.md) | Check cluster health, inspect nodes, create namespaces and Pods, manage Deployments and replicas, expose applications, inspect events, and switch contexts. |
 | 3 | [Workloads & Scheduling](./03-WorkloadsnScheduling.md) | Understand how Kubernetes schedules and manages workloads using labels, node selectors, affinity, anti-affinity, taints, and tolerations, DaemonSets and Static Pods. |
 
+<div align="center">
+
+# Kubernetes
+
+### Table of Contents
+
+</div>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="55" align="center">No.</th>
+      <th align="left">Guide</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">01</td>
+      <td nowrap><a href="./01-kubernetes-installation.md">Kubernetes Installation</a></td>
+    </tr>
+    <tr>
+      <td align="center">02</td>
+      <td nowrap><a href="./02-kubectl-commands.md">kubectl Commands</a></td>
+    </tr>
+    <tr>
+      <td align="center">03</td>
+      <td nowrap><a href="./03-WorkloadsnScheduling.md">Workloads and Scheduling</a></td>
+    </tr>
+  </tbody>
+</table>
+
+
 ## Browse Kubernetes resources
 
 - **[Browse all files in the `k8s` folder](https://github.com/GigaOpsSol/GigaOps-Lab-Guides/tree/main/k8s)** — view these guides and any additional Kubernetes resources added to this folder.
