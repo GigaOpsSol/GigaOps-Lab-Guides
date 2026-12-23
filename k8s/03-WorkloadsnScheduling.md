@@ -1,4 +1,4 @@
-# 03 – Workloads and Scheduling
+# Workloads and Scheduling
 
 ## Lab Scenario
 
