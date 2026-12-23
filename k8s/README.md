@@ -31,14 +31,17 @@ Use the guides in the recommended order below.
     <tr>
       <td align="center">01</td>
       <td nowrap><a href="./01-kubernetes-installation.md">Kubernetes Installation</a></td>
+      <td>Install a Kubernetes cluster on Ubuntu using `kubeadm`. Configure the control plane, join worker nodes, and verify the cluster.</td>
     </tr>
     <tr>
       <td align="center">02</td>
       <td nowrap><a href="./02-kubectl-commands.md">kubectl Commands</a></td>
+      <td>Check cluster health, inspect nodes, create namespaces and Pods, manage Deployments and replicas, expose applications, inspect events, and switch contexts.</td>
     </tr>
     <tr>
       <td align="center">03</td>
       <td nowrap><a href="./03-WorkloadsnScheduling.md">Workloads and Scheduling</a></td>
+      <td>Understand how Kubernetes schedules and manages workloads using labels, node selectors, affinity, anti-affinity, taints, and tolerations, DaemonSets and Static Pods.</td>
     </tr>
   </tbody>
 </table>
