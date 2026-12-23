@@ -855,14 +855,3 @@ kubectl get pods
 
 ---
 
-## Lab Completion Checklist
-
-- [ ] Created the FinBank Dev, Test, and Prod namespaces.
-- [ ] Applied labels to worker nodes and namespaces.
-- [ ] Added and removed Kubernetes annotations.
-- [ ] Manually scheduled a Pod using `nodeName`.
-- [ ] Scheduled a Deployment using `nodeSelector`.
-- [ ] Tested Node Affinity and Pod Anti-Affinity.
-- [ ] Applied a node taint and configured a matching toleration.
-- [ ] Deployed Node Exporter using a DaemonSet.
-- [ ] Created and removed a Static Pod.
