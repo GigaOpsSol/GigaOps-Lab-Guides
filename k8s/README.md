@@ -1,25 +1,8 @@
 # Kubernetes Lab Guides
-
-Welcome to the **GigaOps Kubernetes Lab Guides**. This folder contains practical, command-driven resources for installing a Kubernetes cluster and working with it using `kubectl`.
-
-Use the guides in the recommended order below.
-
-## Start here
-
-| Order | Guide | What you'll learn |
-|---|---|---|
-| 1 | [Kubernetes Installation](./01-kubernetes-installation.md) | Install a Kubernetes cluster on Ubuntu using `kubeadm`. Configure the control plane, join worker nodes, and verify the cluster. |
-| 2 | [kubectl Commands Reference](./02-kubectl-commands.md) | Check cluster health, inspect nodes, create namespaces and Pods, manage Deployments and replicas, expose applications, inspect events, and switch contexts. |
-| 3 | [Workloads & Scheduling](./03-WorkloadsnScheduling.md) | Understand how Kubernetes schedules and manages workloads using labels, node selectors, affinity, anti-affinity, taints, and tolerations, DaemonSets and Static Pods. |
-
-<div align="center">
-
-# Kubernetes
-
 ### Table of Contents
 
+<div align="center">
 </div>
-
 <table width="100%">
   <thead>
     <tr>
